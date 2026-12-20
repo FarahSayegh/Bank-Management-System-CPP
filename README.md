@@ -1,73 +1,112 @@
-# Bank Management System (C++)
+# Bank Management System
 
-A console-based Bank Management System developed using C++. The application allows users to manage bank client records and perform basic financial transactions through a menu-driven interface.
-
-The project uses file handling to store and retrieve client information, allowing data to persist between program executions.
+A console-based **Bank Management System** developed in C++ that allows users to manage clients, perform banking transactions, and administer system users. The project uses text files for data storage and includes login authentication and permission-based access control.
 
 ## Features
 
-### Client Management
-- **Show Client List:** Display all registered clients and their account information.
-- **Add New Client:** Register new clients with unique account numbers.
-- **Delete Client:** Remove existing client records after confirmation.
-- **Update Client Information:** Modify client details, including PIN, name, phone number, and account balance.
-- **Find Client:** Search for a client using their account number.
+### 1. Client Management
+- Show all clients.
+- Add new clients.
+- Delete existing clients.
+- Update client information.
+- Find clients by account number.
 
-### Transactions
-- **Deposit:** Add money to an existing client's account.
-- **Withdraw:** Withdraw money from an account, with a balance check.
-- **Total Balances:** Display all clients' balances and calculate the combined balance of all accounts.
+### 2. Transactions
+- Deposit money into client accounts.
+- Withdraw money from client accounts.
+- Display the total balances of all clients.
 
-## Technologies Used
+### 3. User Management
+- List all system users.
+- Add new users.
+- Delete existing users.
+- Update user information.
+- Find users by username.
+- Prevent deletion of the default Admin account.
 
-- **Programming Language:** C++
-- **Standard Libraries:**
+### 4. Login & Permissions
+- Login screen with username and password authentication.
+- Permission-based access to system features.
+- Assign specific permissions to users.
+- Grant full access to selected users.
+- Control access to client management, transactions, and user management.
+
+## Technologies & Libraries
+- **Language:** C++
+- **Libraries:**
   - `iostream` – Input and output operations.
-  - `iomanip` – Formatting console output.
-  - `fstream` – File handling and data persistence.
+  - `iomanip` – Formatted output.
+  - `fstream` – File handling and data storage.
   - `string` – String manipulation.
-  - `vector` – Managing collections of client records.
+  - `vector` – Dynamic data storage.
 
 ## Data Storage
 
-Client information is stored in a text file named `Clients.txt`.
+The system stores information in two text files:
 
-Each client record contains:
+**1. Clients.txt**
 
+Stores client information:
 - Account Number
 - PIN Code
 - Client Name
 - Phone Number
 - Account Balance
 
-Records are stored using a custom delimiter (`#//#`) to separate individual fields.
+**2. Users.txt**
 
-The application reads client records from the file when needed and updates the file when client information or account balances change.
+Stores system user information:
+- Username
+- Password
+- Permissions
 
-## Getting Started
+Records are stored using the custom delimiter `#//#`.
 
-### Prerequisites
+## How to Run
 
-- A C++ compiler (such as GCC or MinGW).
-- A C++ development environment or code editor.
+### Requirements
+- A C++ compiler (e.g., GCC or MinGW).
+- A terminal or command prompt.
 
 ### Compilation
-
-Compile the source code using:
-
 ```bash
 g++ main.cpp -o BankManagement
 ```
 
-### Run
-
+### Execution
 On Windows:
-
 ```bash
 BankManagement.exe
 ```
 
-On Linux/macOS, compilation and execution may require adapting the Windows-specific console commands (`system("cls")` and `system("pause")`).
+**Note:** The program uses Windows-specific commands such as `system("cls")` and `system("pause")`. These may need to be adapted for Linux or macOS.
+
+## Main Menu
+
+After successfully logging in, users can access the options permitted by their assigned permissions:
+
+1. Show Client List
+2. Add New Client
+3. Delete Client
+4. Update Client Info
+5. Find Client
+6. Transactions
+7. Manage Users
+8. Logout
+
+### Transactions Menu
+1. Deposit
+2. Withdraw
+3. Total Balances
+4. Main Menu
+
+### User Management Menu
+1. List Users
+2. Add New User
+3. Delete User
+4. Update User
+5. Find User
+6. Main Menu
 
 ## Project Structure
 
@@ -76,55 +115,37 @@ Bank-Management-System-CPP/
 │
 ├── main.cpp
 ├── Clients.txt
+├── Users.txt
 └── README.md
 ```
 
-`Clients.txt` is created and populated by the application when client records are added.
-
-## Application Menu
-
-### Main Menu
-
-1. Show Client List
-2. Add New Client
-3. Delete Client
-4. Update Client Info
-5. Find Client
-6. Transactions
-7. Exit
-
-### Transactions Menu
-
-1. Deposit
-2. Withdraw
-3. Total Balances
-4. Back to Main Menu
-
 ## Learning Objectives
 
-This project demonstrates practical applications of fundamental C++ programming concepts, including:
-
-- Structures (`struct`) and enumerations (`enum`).
-- Functions and modular programming.
-- Vectors and data manipulation.
+This project was developed to practice and improve skills in:
+- C++ programming fundamentals.
+- Using structs, enums, and functions.
+- Modular programming and code organization.
+- Working with vectors and data manipulation.
 - File handling using `fstream`.
-- Reading, writing, and updating text files.
-- Searching and managing records.
-- Implementing menu-driven console applications.
+- Reading and writing data in text files.
+- Implementing CRUD operations (Create, Read, Update, Delete).
+- Building menu-driven console applications.
+- Implementing login authentication.
+- Managing user permissions and access control.
 
 ## Future Improvements
 
-- Add input validation and error handling.
-- Implement PIN-based authentication.
-- Prevent negative deposits and invalid withdrawal amounts.
-- Add transaction history.
-- Improve data security by encrypting sensitive information.
+- Improve input validation and error handling.
+- Implement PIN-based client authentication.
+- Prevent negative or invalid transaction amounts.
+- Add transaction history and logs.
+- Encrypt sensitive information and securely store passwords.
 - Replace text-file storage with a database.
-- Introduce a graphical user interface (GUI).
+- Develop a graphical user interface (GUI).
 
 ## Disclaimer
 
-This project is developed for educational purposes. It is not intended for real-world banking operations. Sensitive information such as PIN codes is currently stored in plain text.
+This project is intended for educational purposes only. User passwords and client PINs are stored in plain text, so the system should not be used with real financial information or credentials.
 
 ---
 
