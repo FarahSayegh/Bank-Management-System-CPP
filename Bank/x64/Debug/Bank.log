@@ -1,0 +1,8 @@
+﻿  Bank.cpp
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(64,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(697,32): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(366,1): warning C4715: 'deleteClientByAccountNumber': not all control paths return a value
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(422,1): warning C4715: 'updateClientByAccountNumber': not all control paths return a value
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(1159,1): warning C4715: 'deleteUserByUsername': not all control paths return a value
+C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\Bank\Bank.cpp(1209,1): warning C4715: 'updateUserByUsername': not all control paths return a value
+  Bank.vcxproj -> C:\Users\FarahSayegh\Desktop\C++\AlgoL4\Bank\x64\Debug\Bank.exe
